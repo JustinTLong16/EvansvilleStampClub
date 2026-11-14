@@ -138,6 +138,10 @@ body {
     cursor: pointer;
   }
 
+  .evanspextoggle{
+    visibility: hidden ;
+  }
+
   /* ---- Hero ---- */
   .hero {
     background: linear-gradient(140deg, var(--navy) 0%, var(--navy-dark) 55%, var(--navy-deep) 100%);
